@@ -1,0 +1,253 @@
+"Pathway_ID","N","Partial_r","P","Outcome","Model","FDR","Collection","Pathway","N_GMT","N_Matched","Focus_Label","Scored"
+"SpaceBio::ISR: Target-Gene",54,-0.27139892383498,0.0516294112449351,"Grip","Age_Sex",0.949022649853186,"SpaceBio","ISR: Target-Gene",57,43,"ISR targets",TRUE
+"SpaceBio::ISR: Target-Gene",54,0.264314726186129,0.0582921675816843,"ChairTime","Age_Sex",0.949022649853186,"SpaceBio","ISR: Target-Gene",57,43,"ISR targets",TRUE
+"SpaceBio::PANoptosis",54,-0.250726075153617,0.0730020362419598,"WalkSpeed","Age_Sex",0.949022649853186,"SpaceBio","PANoptosis",37,33,"PANoptosis",TRUE
+"SpaceBio::Antioxidant Defenses",54,-0.210528272349483,0.134111656396685,"Grip","Age_Sex",0.949022649853186,"SpaceBio","Antioxidant Defenses",76,58,"Antioxidant defenses",TRUE
+"SpaceBio::Senescence: Induced",54,0.210450928018119,0.134257987368393,"ChairTime","Age_Sex",0.949022649853186,"SpaceBio","Senescence: Induced",370,313,"Senescence induced",TRUE
+"SpaceBio::Cyto-Ribosome:",54,0.207181039932155,0.140554528572347,"ChairTime","Age_Sex",0.949022649853186,"SpaceBio","Cyto-Ribosome:",106,99,"Cytosolic ribosome",TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis",54,0.205196831588559,0.144481198979217,"Grip","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS: MT-Biogenesis",39,29,"Mitochondrial biogenesis",TRUE
+"SpaceBio::ISR: Target-Gene",54,-0.199612004487743,0.155970404471629,"WalkSpeed","Age_Sex",0.949022649853186,"SpaceBio","ISR: Target-Gene",57,43,"ISR targets",TRUE
+"SpaceBio::Metabolism: TCA Cycle",54,0.197645273354925,0.160172298253462,"WalkSpeed","Age_Sex",0.949022649853186,"SpaceBio","Metabolism: TCA Cycle",24,21,"TCA cycle",TRUE
+"SpaceBio::Metabolism: TCA Cycle",54,-0.19473222731041,0.166547568297127,"ChairTime","Age_Sex",0.949022649853186,"SpaceBio","Metabolism: TCA Cycle",24,21,"TCA cycle",TRUE
+"SpaceBio::OXPHOS: mtDNA Complexes",54,0.1946536507557,0.16672205969316,"WalkSpeed","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS: mtDNA Complexes",12,12,"mtDNA respiratory complexes",TRUE
+"SpaceBio::Extracellular Matrix",54,0.183574569762054,0.192677842670607,"Grip","Age_Sex",0.949022649853186,"SpaceBio","Extracellular Matrix",300,217,"Extracellular matrix",TRUE
+"SpaceBio::Mitophagy",54,0.169276878979792,0.230263483648889,"WalkSpeed","Age_Sex",0.949022649853186,"SpaceBio","Mitophagy",37,26,"Mitophagy",TRUE
+"SpaceBio::OXPHOS: Complex I-IV",54,0.164701050321367,0.24329363810914,"WalkSpeed","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS: Complex I-IV",176,142,"Respiratory complexes I-IV",TRUE
+"SpaceBio::Metabolism: TCA Cycle",54,0.163546572521033,0.246658960527628,"SPPB","Age_Sex",0.949022649853186,"SpaceBio","Metabolism: TCA Cycle",24,21,"TCA cycle",TRUE
+"SpaceBio::Adaptive Immune",54,-0.160491505107886,0.25571657893745,"WalkSpeed","Age_Sex",0.949022649853186,"SpaceBio","Adaptive Immune",68,34,"Adaptive immune",TRUE
+"SpaceBio::Metabolism: Oxidative Metabolosm",54,0.158671766329748,0.261216900550162,"WalkSpeed","Age_Sex",0.949022649853186,"SpaceBio","Metabolism: Oxidative Metabolosm",188,150,"Oxidative metabolism",TRUE
+"SpaceBio::PANoptosis",54,-0.158222955172051,0.262585573215045,"SPPB","Age_Sex",0.949022649853186,"SpaceBio","PANoptosis",37,33,"PANoptosis",TRUE
+"SpaceBio::OXPHOS: Complex I-IV",54,-0.158014847631949,0.263221834312204,"ChairTime","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS: Complex I-IV",176,142,"Respiratory complexes I-IV",TRUE
+"SpaceBio::OXPHOS:OXPHOS+TCA",54,0.156520875994893,0.267819730854847,"WalkSpeed","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS:OXPHOS+TCA",398,322,"OXPHOS and TCA",TRUE
+"SpaceBio::UPR MT/ER: Target-Gene",54,-0.151007199760216,0.285249895517168,"ChairTime","Age_Sex",0.949022649853186,"SpaceBio","UPR MT/ER: Target-Gene",31,28,"UPR MT/ER targets",TRUE
+"SpaceBio::OXPHOS",54,0.14998640918265,0.288556641666056,"WalkSpeed","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS",378,305,"OXPHOS",TRUE
+"SpaceBio::ISR: Target-Gene",54,-0.148207301656428,0.294379529400379,"SPPB","Age_Sex",0.949022649853186,"SpaceBio","ISR: Target-Gene",57,43,"ISR targets",TRUE
+"SpaceBio::OXPHOS",54,-0.146872668529286,0.298797470688984,"ChairTime","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS",378,305,"OXPHOS",TRUE
+"SpaceBio::Extracellular Matrix",54,-0.146405126306213,0.300355239121289,"ChairTime","Age_Sex",0.949022649853186,"SpaceBio","Extracellular Matrix",300,217,"Extracellular matrix",TRUE
+"SpaceBio::OXPHOS:OXPHOS+TCA",54,-0.145512705040193,0.303343173901862,"ChairTime","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS:OXPHOS+TCA",398,322,"OXPHOS and TCA",TRUE
+"SpaceBio::Metabolism: Oxidative Metabolosm",54,-0.141565641916824,0.316787299651855,"ChairTime","Age_Sex",0.949022649853186,"SpaceBio","Metabolism: Oxidative Metabolosm",188,150,"Oxidative metabolism",TRUE
+"SpaceBio::OXPHOS",54,-0.135575918256993,0.337901204332461,"Grip","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS",378,305,"OXPHOS",TRUE
+"SpaceBio::UPR MT/ER: Target-Gene",54,0.134938439916162,0.340198772733886,"WalkSpeed","Age_Sex",0.949022649853186,"SpaceBio","UPR MT/ER: Target-Gene",31,28,"UPR MT/ER targets",TRUE
+"SpaceBio::OXPHOS: MT-Ribosome",54,0.134686885819101,0.341108076496905,"WalkSpeed","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS: MT-Ribosome",102,99,"Mitochondrial ribosome",TRUE
+"SpaceBio::OXPHOS: Complex I-IV",54,-0.134498852270412,0.341788754213197,"Grip","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS: Complex I-IV",176,142,"Respiratory complexes I-IV",TRUE
+"SpaceBio::PANoptosis",54,0.128024517014742,0.365737956536336,"ChairTime","Age_Sex",0.949022649853186,"SpaceBio","PANoptosis",37,33,"PANoptosis",TRUE
+"SpaceBio::OXPHOS:OXPHOS+TCA",54,-0.127774870332976,0.366681290664545,"Grip","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS:OXPHOS+TCA",398,322,"OXPHOS and TCA",TRUE
+"SpaceBio::Cyto-Ribosome:",54,-0.127574213170033,0.367440574496877,"SPPB","Age_Sex",0.949022649853186,"SpaceBio","Cyto-Ribosome:",106,99,"Cytosolic ribosome",TRUE
+"SpaceBio::OXPHOS: MT-Ribosome",54,-0.123911057674623,0.38146832177327,"Grip","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS: MT-Ribosome",102,99,"Mitochondrial ribosome",TRUE
+"SpaceBio::OXPHOS: Complex I-IV",54,0.122517490669815,0.386887421311843,"SPPB","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS: Complex I-IV",176,142,"Respiratory complexes I-IV",TRUE
+"SpaceBio::Innate / Adaptive / mtDNA/dsRNA Immune",54,-0.120205644487684,0.395977170843937,"WalkSpeed","Age_Sex",0.949022649853186,"SpaceBio","Innate / Adaptive / mtDNA/dsRNA Immune",170,115,"Innate/adaptive immune",TRUE
+"SpaceBio::Mitophagy",54,0.119350969336811,0.399368995689623,"SPPB","Age_Sex",0.949022649853186,"SpaceBio","Mitophagy",37,26,"Mitophagy",TRUE
+"SpaceBio::Metabolism: Oxidative Metabolosm",54,-0.117262011620724,0.407730141437912,"Grip","Age_Sex",0.949022649853186,"SpaceBio","Metabolism: Oxidative Metabolosm",188,150,"Oxidative metabolism",TRUE
+"SpaceBio::OXPHOS",54,0.115617283368766,0.414383827565257,"SPPB","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS",378,305,"OXPHOS",TRUE
+"SpaceBio::Metabolism: Oxidative Metabolosm",54,0.114229792548365,0.420044971712993,"SPPB","Age_Sex",0.949022649853186,"SpaceBio","Metabolism: Oxidative Metabolosm",188,150,"Oxidative metabolism",TRUE
+"SpaceBio::OXPHOS:OXPHOS+TCA",54,0.113419257665018,0.423372343185565,"SPPB","Age_Sex",0.949022649853186,"SpaceBio","OXPHOS:OXPHOS+TCA",398,322,"OXPHOS and TCA",TRUE
+"SpaceBio::OXPHOS: MT-Ribosome",54,-0.109857419481325,0.438170343066557,"ChairTime","Age_Sex",0.950036450627708,"SpaceBio","OXPHOS: MT-Ribosome",102,99,"Mitochondrial ribosome",TRUE
+"SpaceBio::Innate / Adaptive / mtDNA/dsRNA Immune",54,0.1030664911847,0.467167308457873,"ChairTime","Age_Sex",0.950036450627708,"SpaceBio","Innate / Adaptive / mtDNA/dsRNA Immune",170,115,"Innate/adaptive immune",TRUE
+"SpaceBio::Cyto-Ribosome:",54,0.101408775323276,0.474399030690089,"WalkSpeed","Age_Sex",0.950036450627708,"SpaceBio","Cyto-Ribosome:",106,99,"Cytosolic ribosome",TRUE
+"SpaceBio::Metabolism: Fatty Acid Oxidation",54,-0.0979573558542941,0.489645061935448,"Grip","Age_Sex",0.950036450627708,"SpaceBio","Metabolism: Fatty Acid Oxidation",16,14,"Fatty acid oxidation",TRUE
+"SpaceBio::Extracellular Matrix",54,0.0859774498289901,0.544485066666379,"WalkSpeed","Age_Sex",0.950036450627708,"SpaceBio","Extracellular Matrix",300,217,"Extracellular matrix",TRUE
+"SpaceBio::Innate / Adaptive / mtDNA/dsRNA Immune",54,-0.0852686579690194,0.547819914088108,"SPPB","Age_Sex",0.950036450627708,"SpaceBio","Innate / Adaptive / mtDNA/dsRNA Immune",170,115,"Innate/adaptive immune",TRUE
+"SpaceBio::OXPHOS: MT-Ribosome",54,0.0849912427708861,0.549127805830765,"SPPB","Age_Sex",0.950036450627708,"SpaceBio","OXPHOS: MT-Ribosome",102,99,"Mitochondrial ribosome",TRUE
+"SpaceBio::Metabolism: Fatty Acid Oxidation",54,-0.0825005545215357,0.560936748397745,"ChairTime","Age_Sex",0.950036450627708,"SpaceBio","Metabolism: Fatty Acid Oxidation",16,14,"Fatty acid oxidation",TRUE
+"SpaceBio::Senescence: Induced",54,-0.0788578492953325,0.578419216766964,"SPPB","Age_Sex",0.950036450627708,"SpaceBio","Senescence: Induced",370,313,"Senescence induced",TRUE
+"SpaceBio::Mitophagy",54,-0.0750896925860415,0.596760669713526,"ChairTime","Age_Sex",0.950036450627708,"SpaceBio","Mitophagy",37,26,"Mitophagy",TRUE
+"SpaceBio::Innate / Adaptive / mtDNA/dsRNA Immune",54,-0.0732293229479504,0.605909582231721,"Grip","Age_Sex",0.950036450627708,"SpaceBio","Innate / Adaptive / mtDNA/dsRNA Immune",170,115,"Innate/adaptive immune",TRUE
+"SpaceBio::OXPHOS: mtDNA Complexes",54,0.0728382388111623,0.607840568067809,"SPPB","Age_Sex",0.950036450627708,"SpaceBio","OXPHOS: mtDNA Complexes",12,12,"mtDNA respiratory complexes",TRUE
+"SpaceBio::Metabolism: TCA Cycle",54,-0.0725181873701283,0.609422805350877,"Grip","Age_Sex",0.950036450627708,"SpaceBio","Metabolism: TCA Cycle",24,21,"TCA cycle",TRUE
+"SpaceBio::Adaptive Immune",54,-0.0718750432223164,0.612607670221951,"SPPB","Age_Sex",0.950036450627708,"SpaceBio","Adaptive Immune",68,34,"Adaptive immune",TRUE
+"SpaceBio::Adaptive Immune",54,0.0716258268948246,0.613843709678282,"ChairTime","Age_Sex",0.950036450627708,"SpaceBio","Adaptive Immune",68,34,"Adaptive immune",TRUE
+"SpaceBio::Innate Immune",54,-0.0715776784619041,0.614082634539777,"Grip","Age_Sex",0.950036450627708,"SpaceBio","Innate Immune",86,65,"Innate immune",TRUE
+"SpaceBio::Senescence: Induced",54,-0.0692252617093301,0.625803920968879,"Grip","Age_Sex",0.951361614893242,"SpaceBio","Senescence: Induced",370,313,"Senescence induced",TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune",54,0.068941293896738,0.627225135482713,"ChairTime","Age_Sex",0.951361614893242,"SpaceBio","mtDNA/dsRNA Innate Immune",47,40,"mtDNA/dsRNA sensing",TRUE
+"SpaceBio::Antioxidant Defenses",54,-0.0627825137226721,0.658371728797107,"SPPB","Age_Sex",0.966992964103638,"SpaceBio","Antioxidant Defenses",76,58,"Antioxidant defenses",TRUE
+"SpaceBio::OXPHOS: mtDNA Complexes",54,-0.0614944688977573,0.664961345591391,"ChairTime","Age_Sex",0.966992964103638,"SpaceBio","OXPHOS: mtDNA Complexes",12,12,"mtDNA respiratory complexes",TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune",54,-0.0575532499313856,0.685279185411385,"Grip","Age_Sex",0.966992964103638,"SpaceBio","mtDNA/dsRNA Innate Immune",47,40,"mtDNA/dsRNA sensing",TRUE
+"SpaceBio::Extracellular Matrix",54,0.0526420050673691,0.710908519060602,"SPPB","Age_Sex",0.966992964103638,"SpaceBio","Extracellular Matrix",300,217,"Extracellular matrix",TRUE
+"SpaceBio::Cyto-Ribosome:",54,-0.0517375108341984,0.715664390796905,"Grip","Age_Sex",0.966992964103638,"SpaceBio","Cyto-Ribosome:",106,99,"Cytosolic ribosome",TRUE
+"SpaceBio::Antioxidant Defenses",54,0.0494844395055182,0.727557410633233,"ChairTime","Age_Sex",0.966992964103638,"SpaceBio","Antioxidant Defenses",76,58,"Antioxidant defenses",TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis",54,0.0468914378033176,0.741323798338426,"ChairTime","Age_Sex",0.968899009517702,"SpaceBio","OXPHOS: MT-Biogenesis",39,29,"Mitochondrial biogenesis",TRUE
+"SpaceBio::Antioxidant Defenses",54,0.045270826390255,0.749968976643871,"WalkSpeed","Age_Sex",0.968899009517702,"SpaceBio","Antioxidant Defenses",76,58,"Antioxidant defenses",TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune",54,-0.0450022294264128,0.751404790493223,"SPPB","Age_Sex",0.968899009517702,"SpaceBio","mtDNA/dsRNA Innate Immune",47,40,"mtDNA/dsRNA sensing",TRUE
+"SpaceBio::UPR MT/ER: Target-Gene",54,0.04348562411373,0.759527502877802,"SPPB","Age_Sex",0.968899009517702,"SpaceBio","UPR MT/ER: Target-Gene",31,28,"UPR MT/ER targets",TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis",54,0.0413375652935803,0.771076144845317,"WalkSpeed","Age_Sex",0.968899009517702,"SpaceBio","OXPHOS: MT-Biogenesis",39,29,"Mitochondrial biogenesis",TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis",54,-0.036086204888129,0.799512334317627,"SPPB","Age_Sex",0.969019563234732,"SpaceBio","OXPHOS: MT-Biogenesis",39,29,"Mitochondrial biogenesis",TRUE
+"SpaceBio::Metabolism: Fatty Acid Oxidation",54,0.0278786837658897,0.844463707738215,"SPPB","Age_Sex",0.975533946271728,"SpaceBio","Metabolism: Fatty Acid Oxidation",16,14,"Fatty acid oxidation",TRUE
+"SpaceBio::Adaptive Immune",54,0.0271162196655533,0.848666991243059,"Grip","Age_Sex",0.975533946271728,"SpaceBio","Adaptive Immune",68,34,"Adaptive immune",TRUE
+"SpaceBio::PANoptosis",54,-0.0256556761932748,0.856730186414146,"Grip","Age_Sex",0.975533946271728,"SpaceBio","PANoptosis",37,33,"PANoptosis",TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune",54,-0.0247084774509526,0.861967183621655,"WalkSpeed","Age_Sex",0.975533946271728,"SpaceBio","mtDNA/dsRNA Innate Immune",47,40,"mtDNA/dsRNA sensing",TRUE
+"SpaceBio::Metabolism: Fatty Acid Oxidation",54,-0.0232324840634034,0.870139509119996,"WalkSpeed","Age_Sex",0.975533946271728,"SpaceBio","Metabolism: Fatty Acid Oxidation",16,14,"Fatty acid oxidation",TRUE
+"SpaceBio::Mitophagy",54,-0.0227054790754989,0.873060753126769,"Grip","Age_Sex",0.975533946271728,"SpaceBio","Mitophagy",37,26,"Mitophagy",TRUE
+"SpaceBio::Senescence: Induced",54,-0.0197608764783857,0.889412824397457,"WalkSpeed","Age_Sex",0.975533946271728,"SpaceBio","Senescence: Induced",370,313,"Senescence induced",TRUE
+"SpaceBio::Innate Immune",54,-0.00992195904894479,0.944344353756915,"WalkSpeed","Age_Sex",0.990139038600601,"SpaceBio","Innate Immune",86,65,"Innate immune",TRUE
+"SpaceBio::Innate Immune",54,-0.00685122045278779,0.961553340032324,"SPPB","Age_Sex",0.992287921677192,"SpaceBio","Innate Immune",86,65,"Innate immune",TRUE
+"SpaceBio::UPR MT/ER: Target-Gene",54,0.00348600311006679,0.980432322297192,"Grip","Age_Sex",0.994259630133617,"SpaceBio","UPR MT/ER: Target-Gene",31,28,"UPR MT/ER targets",TRUE
+"SpaceBio::OXPHOS: mtDNA Complexes",54,0.00277909536066522,0.984399793324906,"Grip","Age_Sex",0.994259630133617,"SpaceBio","OXPHOS: mtDNA Complexes",12,12,"mtDNA respiratory complexes",TRUE
+"SpaceBio::Innate Immune",54,8.4257059348041e-05,0.99952700123256,"ChairTime","Age_Sex",0.999748118894326,"SpaceBio","Innate Immune",86,65,"Innate immune",TRUE
+"SpaceBio::OXPHOS: mtDNA Complexes",54,0.282774575642289,0.0443685637381464,"WalkSpeed","Age_Sex_BMI",0.936853576532201,"SpaceBio","OXPHOS: mtDNA Complexes",12,12,"mtDNA respiratory complexes",TRUE
+"SpaceBio::Metabolism: TCA Cycle",54,0.275732541564066,0.0501764582719643,"WalkSpeed","Age_Sex_BMI",0.936853576532201,"SpaceBio","Metabolism: TCA Cycle",24,21,"TCA cycle",TRUE
+"SpaceBio::ISR: Target-Gene",54,-0.263403177899988,0.061821908024851,"Grip","Age_Sex_BMI",0.936853576532201,"SpaceBio","ISR: Target-Gene",57,43,"ISR targets",TRUE
+"SpaceBio::ISR: Target-Gene",54,0.246361190702063,0.0813814862598148,"ChairTime","Age_Sex_BMI",0.936853576532201,"SpaceBio","ISR: Target-Gene",57,43,"ISR targets",TRUE
+"SpaceBio::OXPHOS: Complex I-IV",54,0.24086744844686,0.0886312310975784,"WalkSpeed","Age_Sex_BMI",0.936853576532201,"SpaceBio","OXPHOS: Complex I-IV",176,142,"Respiratory complexes I-IV",TRUE
+"SpaceBio::Metabolism: Oxidative Metabolosm",54,0.240406947506722,0.0892611216409555,"WalkSpeed","Age_Sex_BMI",0.936853576532201,"SpaceBio","Metabolism: Oxidative Metabolosm",188,150,"Oxidative metabolism",TRUE
+"SpaceBio::OXPHOS:OXPHOS+TCA",54,0.237115356848792,0.0938657579363731,"WalkSpeed","Age_Sex_BMI",0.936853576532201,"SpaceBio","OXPHOS:OXPHOS+TCA",398,322,"OXPHOS and TCA",TRUE
+"SpaceBio::OXPHOS",54,0.235997469081693,0.0954708810787209,"WalkSpeed","Age_Sex_BMI",0.936853576532201,"SpaceBio","OXPHOS",378,305,"OXPHOS",TRUE
+"SpaceBio::OXPHOS: MT-Ribosome",54,0.232485350244095,0.100652570122173,"WalkSpeed","Age_Sex_BMI",0.936853576532201,"SpaceBio","OXPHOS: MT-Ribosome",102,99,"Mitochondrial ribosome",TRUE
+"SpaceBio::Cyto-Ribosome:",54,0.22505044297788,0.11233580581911,"ChairTime","Age_Sex_BMI",0.936853576532201,"SpaceBio","Cyto-Ribosome:",106,99,"Cytosolic ribosome",TRUE
+"SpaceBio::PANoptosis",54,-0.214647347088713,0.130386808282985,"WalkSpeed","Age_Sex_BMI",0.936853576532201,"SpaceBio","PANoptosis",37,33,"PANoptosis",TRUE
+"SpaceBio::Metabolism: TCA Cycle",54,-0.209938101209786,0.139240948285572,"ChairTime","Age_Sex_BMI",0.936853576532201,"SpaceBio","Metabolism: TCA Cycle",24,21,"TCA cycle",TRUE
+"SpaceBio::Antioxidant Defenses",54,-0.201864613886843,0.155452240964421,"Grip","Age_Sex_BMI",0.936853576532201,"SpaceBio","Antioxidant Defenses",76,58,"Antioxidant defenses",TRUE
+"SpaceBio::Senescence: Induced",54,0.199719456412247,0.159984178586573,"ChairTime","Age_Sex_BMI",0.936853576532201,"SpaceBio","Senescence: Induced",370,313,"Senescence induced",TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis",54,0.193296680385821,0.174130964166688,"Grip","Age_Sex_BMI",0.936853576532201,"SpaceBio","OXPHOS: MT-Biogenesis",39,29,"Mitochondrial biogenesis",TRUE
+"SpaceBio::Mitophagy",54,0.18776931818997,0.187012359618701,"WalkSpeed","Age_Sex_BMI",0.936853576532201,"SpaceBio","Mitophagy",37,26,"Mitophagy",TRUE
+"SpaceBio::Metabolism: TCA Cycle",54,0.174263700259099,0.221320896293517,"SPPB","Age_Sex_BMI",0.936853576532201,"SpaceBio","Metabolism: TCA Cycle",24,21,"TCA cycle",TRUE
+"SpaceBio::Extracellular Matrix",54,0.173407621043445,0.223633864520135,"Grip","Age_Sex_BMI",0.936853576532201,"SpaceBio","Extracellular Matrix",300,217,"Extracellular matrix",TRUE
+"SpaceBio::OXPHOS: Complex I-IV",54,-0.173132217928667,0.224381501417407,"ChairTime","Age_Sex_BMI",0.936853576532201,"SpaceBio","OXPHOS: Complex I-IV",176,142,"Respiratory complexes I-IV",TRUE
+"SpaceBio::OXPHOS",54,-0.164738504426719,0.248002106571456,"ChairTime","Age_Sex_BMI",0.936853576532201,"SpaceBio","OXPHOS",378,305,"OXPHOS",TRUE
+"SpaceBio::OXPHOS:OXPHOS+TCA",54,-0.161795054174257,0.256670524909775,"ChairTime","Age_Sex_BMI",0.936853576532201,"SpaceBio","OXPHOS:OXPHOS+TCA",398,322,"OXPHOS and TCA",TRUE
+"SpaceBio::Metabolism: Oxidative Metabolosm",54,-0.158018091530798,0.268088955613871,"ChairTime","Age_Sex_BMI",0.936853576532201,"SpaceBio","Metabolism: Oxidative Metabolosm",188,150,"Oxidative metabolism",TRUE
+"SpaceBio::PANoptosis",54,-0.150300403888668,0.292458175773345,"SPPB","Age_Sex_BMI",0.936853576532201,"SpaceBio","PANoptosis",37,33,"PANoptosis",TRUE
+"SpaceBio::UPR MT/ER: Target-Gene",54,-0.146386288048391,0.305351336885146,"ChairTime","Age_Sex_BMI",0.936853576532201,"SpaceBio","UPR MT/ER: Target-Gene",31,28,"UPR MT/ER targets",TRUE
+"SpaceBio::Cyto-Ribosome:",54,-0.139631540710513,0.328447420553096,"SPPB","Age_Sex_BMI",0.936853576532201,"SpaceBio","Cyto-Ribosome:",106,99,"Cytosolic ribosome",TRUE
+"SpaceBio::Adaptive Immune",54,-0.137266204834192,0.336787832114289,"WalkSpeed","Age_Sex_BMI",0.936853576532201,"SpaceBio","Adaptive Immune",68,34,"Adaptive immune",TRUE
+"SpaceBio::OXPHOS: Complex I-IV",54,0.133081365270703,0.351864035553416,"SPPB","Age_Sex_BMI",0.936853576532201,"SpaceBio","OXPHOS: Complex I-IV",176,142,"Respiratory complexes I-IV",TRUE
+"SpaceBio::ISR: Target-Gene",54,-0.131765574476492,0.356688514826077,"SPPB","Age_Sex_BMI",0.936853576532201,"SpaceBio","ISR: Target-Gene",57,43,"ISR targets",TRUE
+"SpaceBio::Extracellular Matrix",54,-0.131269054510284,0.358519499880084,"ChairTime","Age_Sex_BMI",0.936853576532201,"SpaceBio","Extracellular Matrix",300,217,"Extracellular matrix",TRUE
+"SpaceBio::OXPHOS: MT-Ribosome",54,-0.130440487542356,0.361587679674972,"ChairTime","Age_Sex_BMI",0.936853576532201,"SpaceBio","OXPHOS: MT-Ribosome",102,99,"Mitochondrial ribosome",TRUE
+"SpaceBio::OXPHOS",54,0.128199732310721,0.36996474479151,"SPPB","Age_Sex_BMI",0.936853576532201,"SpaceBio","OXPHOS",378,305,"OXPHOS",TRUE
+"SpaceBio::OXPHOS: Complex I-IV",54,-0.126257165209044,0.377320748301407,"Grip","Age_Sex_BMI",0.936853576532201,"SpaceBio","OXPHOS: Complex I-IV",176,142,"Respiratory complexes I-IV",TRUE
+"SpaceBio::OXPHOS",54,-0.12600947710248,0.378264917526137,"Grip","Age_Sex_BMI",0.936853576532201,"SpaceBio","OXPHOS",378,305,"OXPHOS",TRUE
+"SpaceBio::Metabolism: Oxidative Metabolosm",54,0.125831057171445,0.378945914175415,"SPPB","Age_Sex_BMI",0.936853576532201,"SpaceBio","Metabolism: Oxidative Metabolosm",188,150,"Oxidative metabolism",TRUE
+"SpaceBio::OXPHOS:OXPHOS+TCA",54,0.124843991161255,0.382726558972152,"SPPB","Age_Sex_BMI",0.936853576532201,"SpaceBio","OXPHOS:OXPHOS+TCA",398,322,"OXPHOS and TCA",TRUE
+"SpaceBio::UPR MT/ER: Target-Gene",54,0.122803704772563,0.390611887928925,"WalkSpeed","Age_Sex_BMI",0.936853576532201,"SpaceBio","UPR MT/ER: Target-Gene",31,28,"UPR MT/ER targets",TRUE
+"SpaceBio::Antioxidant Defenses",54,0.122042126350547,0.393579582598793,"WalkSpeed","Age_Sex_BMI",0.936853576532201,"SpaceBio","Antioxidant Defenses",76,58,"Antioxidant defenses",TRUE
+"SpaceBio::Mitophagy",54,0.119991652867508,0.401635287439445,"SPPB","Age_Sex_BMI",0.936853576532201,"SpaceBio","Mitophagy",37,26,"Mitophagy",TRUE
+"SpaceBio::OXPHOS:OXPHOS+TCA",54,-0.118814856730822,0.406301546576366,"Grip","Age_Sex_BMI",0.936981117614885,"SpaceBio","OXPHOS:OXPHOS+TCA",398,322,"OXPHOS and TCA",TRUE
+"SpaceBio::PANoptosis",54,0.116008230672777,0.41755620496438,"ChairTime","Age_Sex_BMI",0.95320911436313,"SpaceBio","PANoptosis",37,33,"PANoptosis",TRUE
+"SpaceBio::OXPHOS: MT-Ribosome",54,-0.112640775553438,0.431291836154147,"Grip","Age_Sex_BMI",0.953848187454788,"SpaceBio","OXPHOS: MT-Ribosome",102,99,"Mitochondrial ribosome",TRUE
+"SpaceBio::Metabolism: Oxidative Metabolosm",54,-0.108055591381354,0.450396249813402,"Grip","Age_Sex_BMI",0.953848187454788,"SpaceBio","Metabolism: Oxidative Metabolosm",188,150,"Oxidative metabolism",TRUE
+"SpaceBio::Metabolism: Fatty Acid Oxidation",54,-0.102831325162641,0.472717983572123,"ChairTime","Age_Sex_BMI",0.953848187454788,"SpaceBio","Metabolism: Fatty Acid Oxidation",16,14,"Fatty acid oxidation",TRUE
+"SpaceBio::OXPHOS: MT-Ribosome",54,0.0995357743444322,0.487096616055569,"SPPB","Age_Sex_BMI",0.953848187454788,"SpaceBio","OXPHOS: MT-Ribosome",102,99,"Mitochondrial ribosome",TRUE
+"SpaceBio::Innate / Adaptive / mtDNA/dsRNA Immune",54,0.0920613139679767,0.520537557014283,"ChairTime","Age_Sex_BMI",0.964274490862524,"SpaceBio","Innate / Adaptive / mtDNA/dsRNA Immune",170,115,"Innate/adaptive immune",TRUE
+"SpaceBio::Metabolism: Fatty Acid Oxidation",54,-0.0860119812374012,0.548416721899992,"Grip","Age_Sex_BMI",0.965556620910631,"SpaceBio","Metabolism: Fatty Acid Oxidation",16,14,"Fatty acid oxidation",TRUE
+"SpaceBio::OXPHOS: mtDNA Complexes",54,0.0843336383471133,0.556276201279975,"SPPB","Age_Sex_BMI",0.965556620910631,"SpaceBio","OXPHOS: mtDNA Complexes",12,12,"mtDNA respiratory complexes",TRUE
+"SpaceBio::Innate / Adaptive / mtDNA/dsRNA Immune",54,-0.0774047134699519,0.589274782658055,"SPPB","Age_Sex_BMI",0.965556620910631,"SpaceBio","Innate / Adaptive / mtDNA/dsRNA Immune",170,115,"Innate/adaptive immune",TRUE
+"SpaceBio::OXPHOS: mtDNA Complexes",54,-0.0772908644710342,0.589824209073609,"ChairTime","Age_Sex_BMI",0.965556620910631,"SpaceBio","OXPHOS: mtDNA Complexes",12,12,"mtDNA respiratory complexes",TRUE
+"SpaceBio::Innate / Adaptive / mtDNA/dsRNA Immune",54,-0.0771103109563894,0.590696015027493,"WalkSpeed","Age_Sex_BMI",0.965556620910631,"SpaceBio","Innate / Adaptive / mtDNA/dsRNA Immune",170,115,"Innate/adaptive immune",TRUE
+"SpaceBio::Mitophagy",54,-0.0759440466830911,0.596341130550878,"ChairTime","Age_Sex_BMI",0.965556620910631,"SpaceBio","Mitophagy",37,26,"Mitophagy",TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis",54,0.0740424469905286,0.605596191550522,"ChairTime","Age_Sex_BMI",0.967241973783873,"SpaceBio","OXPHOS: MT-Biogenesis",39,29,"Mitochondrial biogenesis",TRUE
+"SpaceBio::Innate Immune",54,-0.0724938962806757,0.613178668262035,"Grip","Age_Sex_BMI",0.969079573616923,"SpaceBio","Innate Immune",86,65,"Innate immune",TRUE
+"SpaceBio::Senescence: Induced",54,-0.0700235282201633,0.625358027094022,"SPPB","Age_Sex_BMI",0.973465173506841,"SpaceBio","Senescence: Induced",370,313,"Senescence induced",TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis",54,-0.0681705374327195,0.634559335510052,"WalkSpeed","Age_Sex_BMI",0.973465173506841,"SpaceBio","OXPHOS: MT-Biogenesis",39,29,"Mitochondrial biogenesis",TRUE
+"SpaceBio::Adaptive Immune",54,-0.0661593934813754,0.644608233864677,"SPPB","Age_Sex_BMI",0.973465173506841,"SpaceBio","Adaptive Immune",68,34,"Adaptive immune",TRUE
+"SpaceBio::Innate / Adaptive / mtDNA/dsRNA Immune",54,-0.0647436615093388,0.651720156808973,"Grip","Age_Sex_BMI",0.973465173506841,"SpaceBio","Innate / Adaptive / mtDNA/dsRNA Immune",170,115,"Innate/adaptive immune",TRUE
+"SpaceBio::Metabolism: TCA Cycle",54,-0.0637880246990792,0.656538258481452,"Grip","Age_Sex_BMI",0.973465173506841,"SpaceBio","Metabolism: TCA Cycle",24,21,"TCA cycle",TRUE
+"SpaceBio::Adaptive Immune",54,0.0635571308832472,0.657704460571674,"ChairTime","Age_Sex_BMI",0.973465173506841,"SpaceBio","Adaptive Immune",68,34,"Adaptive immune",TRUE
+"SpaceBio::Cyto-Ribosome:",54,-0.0634241243168583,0.658376619107244,"Grip","Age_Sex_BMI",0.973465173506841,"SpaceBio","Cyto-Ribosome:",106,99,"Cytosolic ribosome",TRUE
+"SpaceBio::Senescence: Induced",54,-0.0597100868889291,0.677252179341816,"Grip","Age_Sex_BMI",0.973465173506841,"SpaceBio","Senescence: Induced",370,313,"Senescence induced",TRUE
+"SpaceBio::Metabolism: Fatty Acid Oxidation",54,0.0577987280410072,0.687044135435401,"WalkSpeed","Age_Sex_BMI",0.973465173506841,"SpaceBio","Metabolism: Fatty Acid Oxidation",16,14,"Fatty acid oxidation",TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune",54,0.0570413913283689,0.690938224686735,"ChairTime","Age_Sex_BMI",0.973465173506841,"SpaceBio","mtDNA/dsRNA Innate Immune",47,40,"mtDNA/dsRNA sensing",TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis",54,-0.055362494570991,0.699598991771415,"SPPB","Age_Sex_BMI",0.973465173506841,"SpaceBio","OXPHOS: MT-Biogenesis",39,29,"Mitochondrial biogenesis",TRUE
+"SpaceBio::ISR: Target-Gene",54,-0.0540250027321809,0.706525852884187,"WalkSpeed","Age_Sex_BMI",0.973465173506841,"SpaceBio","ISR: Target-Gene",57,43,"ISR targets",TRUE
+"SpaceBio::Antioxidant Defenses",54,-0.0524822374402105,0.714545143972185,"SPPB","Age_Sex_BMI",0.97575348965386,"SpaceBio","Antioxidant Defenses",76,58,"Antioxidant defenses",TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune",54,-0.0485580150045907,0.735079579461691,"Grip","Age_Sex_BMI",0.978374084943319,"SpaceBio","mtDNA/dsRNA Innate Immune",47,40,"mtDNA/dsRNA sensing",TRUE
+"SpaceBio::Cyto-Ribosome:",54,0.0462634780210338,0.747172940611575,"WalkSpeed","Age_Sex_BMI",0.978374084943319,"SpaceBio","Cyto-Ribosome:",106,99,"Cytosolic ribosome",TRUE
+"SpaceBio::Metabolism: Fatty Acid Oxidation",54,0.0415522191802965,0.772190629439477,"SPPB","Age_Sex_BMI",0.978374084943319,"SpaceBio","Metabolism: Fatty Acid Oxidation",16,14,"Fatty acid oxidation",TRUE
+"SpaceBio::Extracellular Matrix",54,0.0406499578144192,0.77700898398472,"SPPB","Age_Sex_BMI",0.978374084943319,"SpaceBio","Extracellular Matrix",300,217,"Extracellular matrix",TRUE
+"SpaceBio::Senescence: Induced",54,0.0405696114277209,0.777438464809274,"WalkSpeed","Age_Sex_BMI",0.978374084943319,"SpaceBio","Senescence: Induced",370,313,"Senescence induced",TRUE
+"SpaceBio::UPR MT/ER: Target-Gene",54,0.0396863800914644,0.782163977448425,"SPPB","Age_Sex_BMI",0.978374084943319,"SpaceBio","UPR MT/ER: Target-Gene",31,28,"UPR MT/ER targets",TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune",54,-0.0363975146109374,0.799827583273579,"SPPB","Age_Sex_BMI",0.982249505913195,"SpaceBio","mtDNA/dsRNA Innate Immune",47,40,"mtDNA/dsRNA sensing",TRUE
+"SpaceBio::Antioxidant Defenses",54,0.0344950778370415,0.810091156934386,"ChairTime","Age_Sex_BMI",0.982249505913195,"SpaceBio","Antioxidant Defenses",76,58,"Antioxidant defenses",TRUE
+"SpaceBio::Adaptive Immune",54,0.0338343540276082,0.813663247654255,"Grip","Age_Sex_BMI",0.982249505913195,"SpaceBio","Adaptive Immune",68,34,"Adaptive immune",TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune",54,0.0306694254356056,0.830824804778712,"WalkSpeed","Age_Sex_BMI",0.982249505913195,"SpaceBio","mtDNA/dsRNA Innate Immune",47,40,"mtDNA/dsRNA sensing",TRUE
+"SpaceBio::Mitophagy",54,-0.0224048169660674,0.875989463356249,"Grip","Age_Sex_BMI",0.994655416698954,"SpaceBio","Mitophagy",37,26,"Mitophagy",TRUE
+"SpaceBio::PANoptosis",54,-0.0155266006139734,0.913884906549708,"Grip","Age_Sex_BMI",0.994655416698954,"SpaceBio","PANoptosis",37,33,"PANoptosis",TRUE
+"SpaceBio::Innate Immune",54,-0.015173643107617,0.915835378542996,"WalkSpeed","Age_Sex_BMI",0.994655416698954,"SpaceBio","Innate Immune",86,65,"Innate immune",TRUE
+"SpaceBio::OXPHOS: mtDNA Complexes",54,0.013953048147211,0.922584200491907,"Grip","Age_Sex_BMI",0.994655416698954,"SpaceBio","OXPHOS: mtDNA Complexes",12,12,"mtDNA respiratory complexes",TRUE
+"SpaceBio::Extracellular Matrix",54,0.0128313322396352,0.928791085228672,"WalkSpeed","Age_Sex_BMI",0.996536122909701,"SpaceBio","Extracellular Matrix",300,217,"Extracellular matrix",TRUE
+"SpaceBio::Innate Immune",54,-0.00754201233494222,0.958109434251322,"SPPB","Age_Sex_BMI",0.996665876296825,"SpaceBio","Innate Immune",86,65,"Innate immune",TRUE
+"SpaceBio::Innate Immune",54,0.00103402081546011,0.994254231670926,"ChairTime","Age_Sex_BMI",0.999759576086237,"SpaceBio","Innate Immune",86,65,"Innate immune",TRUE
+"SpaceBio::UPR MT/ER: Target-Gene",54,-0.000712935639413073,0.996038395982674,"Grip","Age_Sex_BMI",0.999759576086237,"SpaceBio","UPR MT/ER: Target-Gene",31,28,"UPR MT/ER targets",TRUE
+"SpaceBio::PANoptosis",54,-0.244474642673555,0.0838165142836516,"WalkSpeed","Age_Sex_Group",0.905134254870456,"SpaceBio","PANoptosis",37,33,"PANoptosis",TRUE
+"SpaceBio::Adaptive Immune",54,-0.215659947771903,0.12853952293571,"WalkSpeed","Age_Sex_Group",0.905134254870456,"SpaceBio","Adaptive Immune",68,34,"Adaptive immune",TRUE
+"SpaceBio::Senescence: Induced",54,0.213456101830402,0.132585464236619,"ChairTime","Age_Sex_Group",0.905134254870456,"SpaceBio","Senescence: Induced",370,313,"Senescence induced",TRUE
+"SpaceBio::ISR: Target-Gene",54,0.199607362941992,0.16022362415419,"ChairTime","Age_Sex_Group",0.905134254870456,"SpaceBio","ISR: Target-Gene",57,43,"ISR targets",TRUE
+"SpaceBio::Innate Immune",54,-0.198963570877263,0.161603929051066,"Grip","Age_Sex_Group",0.905134254870456,"SpaceBio","Innate Immune",86,65,"Innate immune",TRUE
+"SpaceBio::OXPHOS: MT-Ribosome",54,0.189730127878001,0.182366945903127,"WalkSpeed","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS: MT-Ribosome",102,99,"Mitochondrial ribosome",TRUE
+"SpaceBio::OXPHOS: Complex I-IV",54,0.187055913008415,0.188723338969277,"WalkSpeed","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS: Complex I-IV",176,142,"Respiratory complexes I-IV",TRUE
+"SpaceBio::Cyto-Ribosome:",54,0.182603627454127,0.199654495555663,"ChairTime","Age_Sex_Group",0.905134254870456,"SpaceBio","Cyto-Ribosome:",106,99,"Cytosolic ribosome",TRUE
+"SpaceBio::OXPHOS:OXPHOS+TCA",54,0.179303123872395,0.20804194738601,"WalkSpeed","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS:OXPHOS+TCA",398,322,"OXPHOS and TCA",TRUE
+"SpaceBio::Cyto-Ribosome:",54,0.177760226605099,0.21204659585218,"WalkSpeed","Age_Sex_Group",0.905134254870456,"SpaceBio","Cyto-Ribosome:",106,99,"Cytosolic ribosome",TRUE
+"SpaceBio::OXPHOS",54,0.176298095730608,0.215891130698519,"WalkSpeed","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS",378,305,"OXPHOS",TRUE
+"SpaceBio::Metabolism: Oxidative Metabolosm",54,0.17309638824396,0.224478895367807,"WalkSpeed","Age_Sex_Group",0.905134254870456,"SpaceBio","Metabolism: Oxidative Metabolosm",188,150,"Oxidative metabolism",TRUE
+"SpaceBio::Metabolism: TCA Cycle",54,-0.172479434098123,0.226160522803009,"Grip","Age_Sex_Group",0.905134254870456,"SpaceBio","Metabolism: TCA Cycle",24,21,"TCA cycle",TRUE
+"SpaceBio::Metabolism: Fatty Acid Oxidation",54,-0.172105608990111,0.227183682702363,"Grip","Age_Sex_Group",0.905134254870456,"SpaceBio","Metabolism: Fatty Acid Oxidation",16,14,"Fatty acid oxidation",TRUE
+"SpaceBio::Metabolism: TCA Cycle",54,-0.171265101742959,0.229495817679141,"ChairTime","Age_Sex_Group",0.905134254870456,"SpaceBio","Metabolism: TCA Cycle",24,21,"TCA cycle",TRUE
+"SpaceBio::Innate / Adaptive / mtDNA/dsRNA Immune",54,-0.166312072156927,0.243450358780632,"WalkSpeed","Age_Sex_Group",0.905134254870456,"SpaceBio","Innate / Adaptive / mtDNA/dsRNA Immune",170,115,"Innate/adaptive immune",TRUE
+"SpaceBio::OXPHOS: Complex I-IV",54,-0.164875511240305,0.247603518934218,"ChairTime","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS: Complex I-IV",176,142,"Respiratory complexes I-IV",TRUE
+"SpaceBio::Metabolism: TCA Cycle",54,0.162191043218985,0.255492626814986,"WalkSpeed","Age_Sex_Group",0.905134254870456,"SpaceBio","Metabolism: TCA Cycle",24,21,"TCA cycle",TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune",54,-0.161661015268923,0.257070059627111,"Grip","Age_Sex_Group",0.905134254870456,"SpaceBio","mtDNA/dsRNA Innate Immune",47,40,"mtDNA/dsRNA sensing",TRUE
+"SpaceBio::OXPHOS: Complex I-IV",54,-0.1591927600984,0.264502076512706,"Grip","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS: Complex I-IV",176,142,"Respiratory complexes I-IV",TRUE
+"SpaceBio::Antioxidant Defenses",54,-0.157048037480896,0.27107534114275,"Grip","Age_Sex_Group",0.905134254870456,"SpaceBio","Antioxidant Defenses",76,58,"Antioxidant defenses",TRUE
+"SpaceBio::OXPHOS",54,-0.156334154907415,0.273287137536406,"ChairTime","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS",378,305,"OXPHOS",TRUE
+"SpaceBio::OXPHOS: mtDNA Complexes",54,0.154815029442531,0.278033483003422,"WalkSpeed","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS: mtDNA Complexes",12,12,"mtDNA respiratory complexes",TRUE
+"SpaceBio::OXPHOS:OXPHOS+TCA",54,-0.152682053754276,0.284788986364301,"ChairTime","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS:OXPHOS+TCA",398,322,"OXPHOS and TCA",TRUE
+"SpaceBio::OXPHOS",54,-0.152661323186185,0.284855167048417,"Grip","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS",378,305,"OXPHOS",TRUE
+"SpaceBio::OXPHOS:OXPHOS+TCA",54,-0.149102145642382,0.296367049523388,"Grip","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS:OXPHOS+TCA",398,322,"OXPHOS and TCA",TRUE
+"SpaceBio::Metabolism: Oxidative Metabolosm",54,-0.148293167853298,0.299025103696285,"Grip","Age_Sex_Group",0.905134254870456,"SpaceBio","Metabolism: Oxidative Metabolosm",188,150,"Oxidative metabolism",TRUE
+"SpaceBio::PANoptosis",54,-0.144306934936862,0.312347082805296,"SPPB","Age_Sex_Group",0.905134254870456,"SpaceBio","PANoptosis",37,33,"PANoptosis",TRUE
+"SpaceBio::Metabolism: Oxidative Metabolosm",54,-0.144112197576368,0.313007452735834,"ChairTime","Age_Sex_Group",0.905134254870456,"SpaceBio","Metabolism: Oxidative Metabolosm",188,150,"Oxidative metabolism",TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis",54,0.139856593105467,0.32766068460703,"Grip","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS: MT-Biogenesis",39,29,"Mitochondrial biogenesis",TRUE
+"SpaceBio::Metabolism: TCA Cycle",54,0.137176976828176,0.337105019734687,"SPPB","Age_Sex_Group",0.905134254870456,"SpaceBio","Metabolism: TCA Cycle",24,21,"TCA cycle",TRUE
+"SpaceBio::OXPHOS: MT-Ribosome",54,-0.134113410989369,0.348108100381472,"ChairTime","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS: MT-Ribosome",102,99,"Mitochondrial ribosome",TRUE
+"SpaceBio::Innate / Adaptive / mtDNA/dsRNA Immune",54,-0.133453839378044,0.350505628674562,"Grip","Age_Sex_Group",0.905134254870456,"SpaceBio","Innate / Adaptive / mtDNA/dsRNA Immune",170,115,"Innate/adaptive immune",TRUE
+"SpaceBio::UPR MT/ER: Target-Gene",54,-0.132195264059752,0.355108593279714,"ChairTime","Age_Sex_Group",0.905134254870456,"SpaceBio","UPR MT/ER: Target-Gene",31,28,"UPR MT/ER targets",TRUE
+"SpaceBio::OXPHOS: Complex I-IV",54,0.129003203941144,0.366947624708553,"SPPB","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS: Complex I-IV",176,142,"Respiratory complexes I-IV",TRUE
+"SpaceBio::Mitophagy",54,0.127883560166342,0.371156087324264,"WalkSpeed","Age_Sex_Group",0.905134254870456,"SpaceBio","Mitophagy",37,26,"Mitophagy",TRUE
+"SpaceBio::OXPHOS",54,0.125040557217026,0.381971894173369,"SPPB","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS",378,305,"OXPHOS",TRUE
+"SpaceBio::Antioxidant Defenses",54,0.124186870875619,0.385255823410007,"WalkSpeed","Age_Sex_Group",0.905134254870456,"SpaceBio","Antioxidant Defenses",76,58,"Antioxidant defenses",TRUE
+"SpaceBio::Innate / Adaptive / mtDNA/dsRNA Immune",54,0.123284818956002,0.388743907044561,"ChairTime","Age_Sex_Group",0.905134254870456,"SpaceBio","Innate / Adaptive / mtDNA/dsRNA Immune",170,115,"Innate/adaptive immune",TRUE
+"SpaceBio::OXPHOS:OXPHOS+TCA",54,0.120334127229028,0.400283178366177,"SPPB","Age_Sex_Group",0.905134254870456,"SpaceBio","OXPHOS:OXPHOS+TCA",398,322,"OXPHOS and TCA",TRUE
+"SpaceBio::Metabolism: Oxidative Metabolosm",54,0.116321299141982,0.41629204267898,"SPPB","Age_Sex_Group",0.907200094988712,"SpaceBio","Metabolism: Oxidative Metabolosm",188,150,"Oxidative metabolism",TRUE
+"SpaceBio::Mitophagy",54,-0.114985789697085,0.421700032605516,"Grip","Age_Sex_Group",0.907200094988712,"SpaceBio","Mitophagy",37,26,"Mitophagy",TRUE
+"SpaceBio::PANoptosis",54,0.113688991265476,0.426989259177273,"ChairTime","Age_Sex_Group",0.907200094988712,"SpaceBio","PANoptosis",37,33,"PANoptosis",TRUE
+"SpaceBio::ISR: Target-Gene",54,-0.111283195727921,0.436900279695781,"Grip","Age_Sex_Group",0.907808239740577,"SpaceBio","ISR: Target-Gene",57,43,"ISR targets",TRUE
+"SpaceBio::OXPHOS: MT-Ribosome",54,0.110449364042939,0.440365085730949,"SPPB","Age_Sex_Group",0.907808239740577,"SpaceBio","OXPHOS: MT-Ribosome",102,99,"Mitochondrial ribosome",TRUE
+"SpaceBio::Innate / Adaptive / mtDNA/dsRNA Immune",54,-0.106667202797073,0.456271295534507,"SPPB","Age_Sex_Group",0.907808239740577,"SpaceBio","Innate / Adaptive / mtDNA/dsRNA Immune",170,115,"Innate/adaptive immune",TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune",54,0.105996543605335,0.459124112799879,"ChairTime","Age_Sex_Group",0.907808239740577,"SpaceBio","mtDNA/dsRNA Innate Immune",47,40,"mtDNA/dsRNA sensing",TRUE
+"SpaceBio::UPR MT/ER: Target-Gene",54,0.104399892667954,0.465954671725252,"WalkSpeed","Age_Sex_Group",0.907808239740577,"SpaceBio","UPR MT/ER: Target-Gene",31,28,"UPR MT/ER targets",TRUE
+"SpaceBio::Cyto-Ribosome:",54,-0.0977142634079017,0.495141037108914,"SPPB","Age_Sex_Group",0.920621717787722,"SpaceBio","Cyto-Ribosome:",106,99,"Cytosolic ribosome",TRUE
+"SpaceBio::OXPHOS: MT-Ribosome",54,-0.0970588391388575,0.498052347200844,"Grip","Age_Sex_Group",0.920621717787722,"SpaceBio","OXPHOS: MT-Ribosome",102,99,"Mitochondrial ribosome",TRUE
+"SpaceBio::Adaptive Immune",54,-0.0951196109299841,0.506717557390042,"SPPB","Age_Sex_Group",0.920621717787722,"SpaceBio","Adaptive Immune",68,34,"Adaptive immune",TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune",54,-0.0933018903959916,0.514908976737144,"WalkSpeed","Age_Sex_Group",0.920621717787722,"SpaceBio","mtDNA/dsRNA Innate Immune",47,40,"mtDNA/dsRNA sensing",TRUE
+"SpaceBio::Adaptive Immune",54,0.0929522425941454,0.516492245973974,"ChairTime","Age_Sex_Group",0.920621717787722,"SpaceBio","Adaptive Immune",68,34,"Adaptive immune",TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis",54,0.0914415585473388,0.523360890326107,"ChairTime","Age_Sex_Group",0.920621717787722,"SpaceBio","OXPHOS: MT-Biogenesis",39,29,"Mitochondrial biogenesis",TRUE
+"SpaceBio::Innate Immune",54,-0.0908849821727884,0.525902880581412,"WalkSpeed","Age_Sex_Group",0.920621717787722,"SpaceBio","Innate Immune",86,65,"Innate immune",TRUE
+"SpaceBio::Mitophagy",54,0.089602667351762,0.531782638686833,"SPPB","Age_Sex_Group",0.920621717787722,"SpaceBio","Mitophagy",37,26,"Mitophagy",TRUE
+"SpaceBio::OXPHOS: mtDNA Complexes",54,-0.0861576994975,0.547736856702505,"Grip","Age_Sex_Group",0.920621717787722,"SpaceBio","OXPHOS: mtDNA Complexes",12,12,"mtDNA respiratory complexes",TRUE
+"SpaceBio::Extracellular Matrix",54,-0.084380573126669,0.55605568988377,"ChairTime","Age_Sex_Group",0.920621717787722,"SpaceBio","Extracellular Matrix",300,217,"Extracellular matrix",TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune",54,-0.0840592024041787,0.557566397008965,"SPPB","Age_Sex_Group",0.920621717787722,"SpaceBio","mtDNA/dsRNA Innate Immune",47,40,"mtDNA/dsRNA sensing",TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis",54,-0.0837524515052821,0.559010182066423,"SPPB","Age_Sex_Group",0.920621717787722,"SpaceBio","OXPHOS: MT-Biogenesis",39,29,"Mitochondrial biogenesis",TRUE
+"SpaceBio::Senescence: Induced",54,-0.0776010135456072,0.588327991455565,"SPPB","Age_Sex_Group",0.929805077405299,"SpaceBio","Senescence: Induced",370,313,"Senescence induced",TRUE
+"SpaceBio::Senescence: Induced",54,-0.0735536576373999,0.60798515300915,"Grip","Age_Sex_Group",0.934725473333795,"SpaceBio","Senescence: Induced",370,313,"Senescence induced",TRUE
+"SpaceBio::ISR: Target-Gene",54,-0.0664299207510721,0.643252795490567,"SPPB","Age_Sex_Group",0.943077078662005,"SpaceBio","ISR: Target-Gene",57,43,"ISR targets",TRUE
+"SpaceBio::Metabolism: Fatty Acid Oxidation",54,-0.0657281531196046,0.64677126957311,"ChairTime","Age_Sex_Group",0.943077078662005,"SpaceBio","Metabolism: Fatty Acid Oxidation",16,14,"Fatty acid oxidation",TRUE
+"SpaceBio::ISR: Target-Gene",54,-0.0648927912253057,0.650969541990208,"WalkSpeed","Age_Sex_Group",0.945801486910534,"SpaceBio","ISR: Target-Gene",57,43,"ISR targets",TRUE
+"SpaceBio::Metabolism: Fatty Acid Oxidation",54,-0.0638721431246946,0.656113593073463,"WalkSpeed","Age_Sex_Group",0.945801486910534,"SpaceBio","Metabolism: Fatty Acid Oxidation",16,14,"Fatty acid oxidation",TRUE
+"SpaceBio::UPR MT/ER: Target-Gene",54,-0.0610781467203366,0.670275759767494,"Grip","Age_Sex_Group",0.946769704564556,"SpaceBio","UPR MT/ER: Target-Gene",31,28,"UPR MT/ER targets",TRUE
+"SpaceBio::Innate Immune",54,-0.0521280339248443,0.716390649462681,"SPPB","Age_Sex_Group",0.962930671081127,"SpaceBio","Innate Immune",86,65,"Innate immune",TRUE
+"SpaceBio::Mitophagy",54,-0.0454991817336277,0.75121475787752,"ChairTime","Age_Sex_Group",0.975715720001836,"SpaceBio","Mitophagy",37,26,"Mitophagy",TRUE
+"SpaceBio::Innate Immune",54,0.041652184524939,0.771657303390543,"ChairTime","Age_Sex_Group",0.979582561646152,"SpaceBio","Innate Immune",86,65,"Innate immune",TRUE
+"SpaceBio::OXPHOS: mtDNA Complexes",54,0.0399735484194954,0.780626689767084,"SPPB","Age_Sex_Group",0.979582561646152,"SpaceBio","OXPHOS: mtDNA Complexes",12,12,"mtDNA respiratory complexes",TRUE
+"SpaceBio::Extracellular Matrix",54,-0.0396192543388518,0.78252343843776,"WalkSpeed","Age_Sex_Group",0.979582561646152,"SpaceBio","Extracellular Matrix",300,217,"Extracellular matrix",TRUE
+"SpaceBio::Extracellular Matrix",54,0.0379632634968376,0.791405405848766,"Grip","Age_Sex_Group",0.979582561646152,"SpaceBio","Extracellular Matrix",300,217,"Extracellular matrix",TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis",54,-0.0344070703744568,0.810566734762623,"WalkSpeed","Age_Sex_Group",0.979582561646152,"SpaceBio","OXPHOS: MT-Biogenesis",39,29,"Mitochondrial biogenesis",TRUE
+"SpaceBio::OXPHOS: mtDNA Complexes",54,-0.0304692993590233,0.831912693233429,"ChairTime","Age_Sex_Group",0.985633145993451,"SpaceBio","OXPHOS: mtDNA Complexes",12,12,"mtDNA respiratory complexes",TRUE
+"SpaceBio::Cyto-Ribosome:",54,0.0250443818632905,0.861514984190668,"Grip","Age_Sex_Group",0.985633145993451,"SpaceBio","Cyto-Ribosome:",106,99,"Cytosolic ribosome",TRUE
+"SpaceBio::Antioxidant Defenses",54,-0.0246901266638532,0.863455090391846,"SPPB","Age_Sex_Group",0.985633145993451,"SpaceBio","Antioxidant Defenses",76,58,"Antioxidant defenses",TRUE
+"SpaceBio::Extracellular Matrix",54,-0.0217926468821855,0.879352324525804,"SPPB","Age_Sex_Group",0.986271093512812,"SpaceBio","Extracellular Matrix",300,217,"Extracellular matrix",TRUE
+"SpaceBio::PANoptosis",54,0.019180579833193,0.893724309507253,"Grip","Age_Sex_Group",0.994542308578429,"SpaceBio","PANoptosis",37,33,"PANoptosis",TRUE
+"SpaceBio::UPR MT/ER: Target-Gene",54,0.0188799225683361,0.89538083203153,"SPPB","Age_Sex_Group",0.994542308578429,"SpaceBio","UPR MT/ER: Target-Gene",31,28,"UPR MT/ER targets",TRUE
+"SpaceBio::Adaptive Immune",54,-0.0169729918173945,0.905897400663065,"Grip","Age_Sex_Group",0.994542308578429,"SpaceBio","Adaptive Immune",68,34,"Adaptive immune",TRUE
+"SpaceBio::Senescence: Induced",54,-0.014433622769625,0.919926372273053,"WalkSpeed","Age_Sex_Group",0.994542308578429,"SpaceBio","Senescence: Induced",370,313,"Senescence induced",TRUE
+"SpaceBio::Antioxidant Defenses",54,0.0135385886019304,0.924877051859344,"ChairTime","Age_Sex_Group",0.994542308578429,"SpaceBio","Antioxidant Defenses",76,58,"Antioxidant defenses",TRUE
+"SpaceBio::Metabolism: Fatty Acid Oxidation",54,0.007692564625251,0.957273989724177,"SPPB","Age_Sex_Group",0.994542308578429,"SpaceBio","Metabolism: Fatty Acid Oxidation",16,14,"Fatty acid oxidation",TRUE
