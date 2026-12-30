@@ -1,0 +1,146 @@
+"Pathway_ID","Collection","Pathway","N_GMT","N_Matched","Focus_Label","Scored"
+"SpaceBio::Senescence","SpaceBio","Senescence",866,734,NA,FALSE
+"SpaceBio::Senescence: Induced","SpaceBio","Senescence: Induced",370,313,"Senescence induced",TRUE
+"SpaceBio::Senescence: Inhibited","SpaceBio","Senescence: Inhibited",496,421,NA,TRUE
+"SpaceBio::Extracellular Matrix","SpaceBio","Extracellular Matrix",300,217,"Extracellular matrix",TRUE
+"SpaceBio::Innate / Adaptive / mtDNA/dsRNA Immune","SpaceBio","Innate / Adaptive / mtDNA/dsRNA Immune",170,115,"Innate/adaptive immune",TRUE
+"SpaceBio::Innate Immune","SpaceBio","Innate Immune",86,65,"Innate immune",TRUE
+"SpaceBio::Innate Immune: Canonical","SpaceBio","Innate Immune: Canonical",32,26,NA,TRUE
+"SpaceBio::Innate Immune: Non-Canonical","SpaceBio","Innate Immune: Non-Canonical",25,23,NA,TRUE
+"SpaceBio::Innate Immune: Inflammation","SpaceBio","Innate Immune: Inflammation",22,12,NA,TRUE
+"SpaceBio::Innate Immune: Antigen Presentation","SpaceBio","Innate Immune: Antigen Presentation",9,5,NA,TRUE
+"SpaceBio::Adaptive Immune","SpaceBio","Adaptive Immune",68,34,"Adaptive immune",TRUE
+"SpaceBio::Adaptive Immune: Antigen Presentation","SpaceBio","Adaptive Immune: Antigen Presentation",14,9,NA,TRUE
+"SpaceBio::Adaptive Immune: Cytokines","SpaceBio","Adaptive Immune: Cytokines",12,7,NA,TRUE
+"SpaceBio::Adaptive Immune: Interleukins","SpaceBio","Adaptive Immune: Interleukins",9,4,NA,FALSE
+"SpaceBio::Adaptive Immune: Surface Marker/Receptor Signaling","SpaceBio","Adaptive Immune: Surface Marker/Receptor Signaling",32,14,NA,TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune","SpaceBio","mtDNA/dsRNA Innate Immune",47,40,"mtDNA/dsRNA sensing",TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune: mtdsRNA/mtDNA","SpaceBio","mtDNA/dsRNA Innate Immune: mtdsRNA/mtDNA",39,32,NA,TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune: mtdsRNA","SpaceBio","mtDNA/dsRNA Innate Immune: mtdsRNA",28,24,NA,TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune: mtDNA","SpaceBio","mtDNA/dsRNA Innate Immune: mtDNA",22,18,NA,TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune: Release mtDNA/dsRNA","SpaceBio","mtDNA/dsRNA Innate Immune: Release mtDNA/dsRNA",5,5,NA,TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune: cGAS-STING","SpaceBio","mtDNA/dsRNA Innate Immune: cGAS-STING",2,2,NA,FALSE
+"SpaceBio::mtDNA/dsRNA Innate Immune: NFKB-Signaling","SpaceBio","mtDNA/dsRNA Innate Immune: NFKB-Signaling",5,5,NA,TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune: ZBP1","SpaceBio","mtDNA/dsRNA Innate Immune: ZBP1",5,4,NA,FALSE
+"SpaceBio::mtDNA/dsRNA Innate Immune: ZBP1: Activator","SpaceBio","mtDNA/dsRNA Innate Immune: ZBP1: Activator",2,1,NA,FALSE
+"SpaceBio::mtDNA/dsRNA Innate Immune: ZBP1: Repressor","SpaceBio","mtDNA/dsRNA Innate Immune: ZBP1: Repressor",3,3,NA,FALSE
+"SpaceBio::mtDNA/dsRNA Innate Immune: Inflammasome","SpaceBio","mtDNA/dsRNA Innate Immune: Inflammasome",8,6,NA,TRUE
+"SpaceBio::mtDNA/dsRNA Innate Immune: Toll Like Receptors","SpaceBio","mtDNA/dsRNA Innate Immune: Toll Like Receptors",4,3,NA,FALSE
+"SpaceBio::mtDNA/dsRNA Innate Immune: MAVS singlesome","SpaceBio","mtDNA/dsRNA Innate Immune: MAVS singlesome",14,11,NA,TRUE
+"SpaceBio::ISR / UPR MT/ER","SpaceBio","ISR / UPR MT/ER",115,96,NA,TRUE
+"SpaceBio::ISR","SpaceBio","ISR",77,61,NA,TRUE
+"SpaceBio::ISR: Sensor/Initiator","SpaceBio","ISR: Sensor/Initiator",12,12,NA,TRUE
+"SpaceBio::ISR: Regulator","SpaceBio","ISR: Regulator",8,6,NA,TRUE
+"SpaceBio::ISR: Regulator: ISR Activator","SpaceBio","ISR: Regulator: ISR Activator",5,3,NA,FALSE
+"SpaceBio::ISR: Regulator: ISR Inhibitor","SpaceBio","ISR: Regulator: ISR Inhibitor",3,3,NA,FALSE
+"SpaceBio::ISR: Target-Gene","SpaceBio","ISR: Target-Gene",57,43,"ISR targets",TRUE
+"SpaceBio::ISR: Target-Gene: AA-Uptake/Biosynthesis","SpaceBio","ISR: Target-Gene: AA-Uptake/Biosynthesis",3,2,NA,FALSE
+"SpaceBio::ISR: Target-Gene: Autophagy","SpaceBio","ISR: Target-Gene: Autophagy",7,7,NA,TRUE
+"SpaceBio::ISR: Target-Gene: Anti-oxidant","SpaceBio","ISR: Target-Gene: Anti-oxidant",14,11,NA,TRUE
+"SpaceBio::ISR: Target-Gene: Death Factors","SpaceBio","ISR: Target-Gene: Death Factors",9,8,NA,TRUE
+"SpaceBio::ISR: Target-Gene: Survivial Factors","SpaceBio","ISR: Target-Gene: Survivial Factors",7,6,NA,TRUE
+"SpaceBio::ISR: Target-Gene: Cytokine/Chemokine","SpaceBio","ISR: Target-Gene: Cytokine/Chemokine",17,9,NA,TRUE
+"SpaceBio::UPR MT/ER","SpaceBio","UPR MT/ER",40,37,NA,TRUE
+"SpaceBio::UPR MT/ER: Sensor/Initiator","SpaceBio","UPR MT/ER: Sensor/Initiator",8,8,NA,TRUE
+"SpaceBio::UPR MT/ER: Sensor/Initiator: UPR MT","SpaceBio","UPR MT/ER: Sensor/Initiator: UPR MT",3,2,NA,FALSE
+"SpaceBio::UPR MT/ER: Sensor/Initiator: UPR ER","SpaceBio","UPR MT/ER: Sensor/Initiator: UPR ER",6,6,NA,TRUE
+"SpaceBio::UPR MT/ER: Target-Gene","SpaceBio","UPR MT/ER: Target-Gene",31,28,"UPR MT/ER targets",TRUE
+"SpaceBio::UPR MT/ER: Target-Gene: UPR MT","SpaceBio","UPR MT/ER: Target-Gene: UPR MT",11,10,NA,TRUE
+"SpaceBio::UPR MT/ER: Target-Gene: UPR ER","SpaceBio","UPR MT/ER: Target-Gene: UPR ER",20,18,NA,TRUE
+"SpaceBio::PANoptosis","SpaceBio","PANoptosis",37,33,"PANoptosis",TRUE
+"SpaceBio::PANoptosis: Necroptosis","SpaceBio","PANoptosis: Necroptosis",12,10,NA,TRUE
+"SpaceBio::PANoptosis: Necroptosis: NLRP3-I","SpaceBio","PANoptosis: Necroptosis: NLRP3-I",7,6,NA,TRUE
+"SpaceBio::PANoptosis: Necroptosis: Inflammasome","SpaceBio","PANoptosis: Necroptosis: Inflammasome",5,4,NA,FALSE
+"SpaceBio::PANoptosis: Apoptosis","SpaceBio","PANoptosis: Apoptosis",18,17,NA,TRUE
+"SpaceBio::PANoptosis: Apoptosis: Extrinsic","SpaceBio","PANoptosis: Apoptosis: Extrinsic",11,10,NA,TRUE
+"SpaceBio::PANoptosis: Apoptosis: Intrinsic","SpaceBio","PANoptosis: Apoptosis: Intrinsic",7,7,NA,TRUE
+"SpaceBio::PANoptosis: Apoptosis: Intrinsic/Extrinsic","SpaceBio","PANoptosis: Apoptosis: Intrinsic/Extrinsic",2,2,NA,FALSE
+"SpaceBio::PANoptosis: Pyroptosis","SpaceBio","PANoptosis: Pyroptosis",7,6,NA,TRUE
+"SpaceBio::PANoptosis: Pyroptosis: Intrinsic","SpaceBio","PANoptosis: Pyroptosis: Intrinsic",4,4,NA,FALSE
+"SpaceBio::PANoptosis: Apoptosis/Pyroptosis: Extrinsic","SpaceBio","PANoptosis: Apoptosis/Pyroptosis: Extrinsic",3,2,NA,FALSE
+"SpaceBio::PANoptosis: PANoptosis Regulators","SpaceBio","PANoptosis: PANoptosis Regulators",10,8,NA,TRUE
+"SpaceBio::PANoptosis: PANoptosis Regulators: Death Factors","SpaceBio","PANoptosis: PANoptosis Regulators: Death Factors",5,4,NA,FALSE
+"SpaceBio::PANoptosis: PANoptosis Regulators: Survivial","SpaceBio","PANoptosis: PANoptosis Regulators: Survivial",5,4,NA,FALSE
+"SpaceBio::OXPHOS","SpaceBio","OXPHOS",378,305,"OXPHOS",TRUE
+"SpaceBio::OXPHOS:OXPHOS+TCA","SpaceBio","OXPHOS:OXPHOS+TCA",398,322,"OXPHOS and TCA",TRUE
+"SpaceBio::OXPHOS: Complex I-IV","SpaceBio","OXPHOS: Complex I-IV",176,142,"Respiratory complexes I-IV",TRUE
+"SpaceBio::OXPHOS: Complex I","SpaceBio","OXPHOS: Complex I",63,59,NA,TRUE
+"SpaceBio::OXPHOS: Complex II","SpaceBio","OXPHOS: Complex II",10,8,NA,TRUE
+"SpaceBio::OXPHOS: Complex III","SpaceBio","OXPHOS: Complex III",17,16,NA,TRUE
+"SpaceBio::OXPHOS: Complex IV","SpaceBio","OXPHOS: Complex IV",40,36,NA,TRUE
+"SpaceBio::OXPHOS: Complex V","SpaceBio","OXPHOS: Complex V",47,24,NA,TRUE
+"SpaceBio::OXPHOS: mtDNA Complexes","SpaceBio","OXPHOS: mtDNA Complexes",12,12,"mtDNA respiratory complexes",TRUE
+"SpaceBio::OXPHOS: MT-DNA tRNA","SpaceBio","OXPHOS: MT-DNA tRNA",16,0,NA,FALSE
+"SpaceBio::OXPHOS: MT-Ribosome","SpaceBio","OXPHOS: MT-Ribosome",102,99,"Mitochondrial ribosome",TRUE
+"SpaceBio::OXPHOS: MT-Ribosome Subunits","SpaceBio","OXPHOS: MT-Ribosome Subunits",78,76,NA,TRUE
+"SpaceBio::OXPHOS: MT-Ribosome Subunits: Small","SpaceBio","OXPHOS: MT-Ribosome Subunits: Small",29,27,NA,TRUE
+"SpaceBio::OXPHOS: MT-Ribosome Subunits: Large","SpaceBio","OXPHOS: MT-Ribosome Subunits: Large",49,49,NA,TRUE
+"SpaceBio::OXPHOS: MT-Ribosome: Biogenesis/Assembly","SpaceBio","OXPHOS: MT-Ribosome: Biogenesis/Assembly",24,23,NA,TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis","SpaceBio","OXPHOS: MT-Biogenesis",39,29,"Mitochondrial biogenesis",TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis: mtDNA replication","SpaceBio","OXPHOS: MT-Biogenesis: mtDNA replication",7,6,NA,TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis: mtDNA transcription","SpaceBio","OXPHOS: MT-Biogenesis: mtDNA transcription",15,11,NA,TRUE
+"SpaceBio::OXPHOS: MT-Biogenesis: nDNA transcription","SpaceBio","OXPHOS: MT-Biogenesis: nDNA transcription",35,26,NA,TRUE
+"SpaceBio::Metabolism","SpaceBio","Metabolism",168,129,NA,TRUE
+"SpaceBio::Metabolism: Non-oxidative Metabolosm","SpaceBio","Metabolism: Non-oxidative Metabolosm",168,129,NA,TRUE
+"SpaceBio::Metabolism: Oxidative Metabolosm","SpaceBio","Metabolism: Oxidative Metabolosm",188,150,"Oxidative metabolism",TRUE
+"SpaceBio::Metabolism: Glycolysis","SpaceBio","Metabolism: Glycolysis",25,17,NA,TRUE
+"SpaceBio::Metabolism: TCA Cycle","SpaceBio","Metabolism: TCA Cycle",24,21,"TCA cycle",TRUE
+"SpaceBio::Metabolism: Fatty Acid Synthesis","SpaceBio","Metabolism: Fatty Acid Synthesis",8,6,NA,TRUE
+"SpaceBio::Metabolism: Fatty Acid Oxidation","SpaceBio","Metabolism: Fatty Acid Oxidation",16,14,"Fatty acid oxidation",TRUE
+"SpaceBio::Metabolism: Coq Synthesis","SpaceBio","Metabolism: Coq Synthesis",15,11,NA,TRUE
+"SpaceBio::Metabolism: ATP/NAD+ Carriers","SpaceBio","Metabolism: ATP/NAD+ Carriers",10,7,NA,TRUE
+"SpaceBio::Metabolism: Additional Carriers","SpaceBio","Metabolism: Additional Carriers",14,9,NA,TRUE
+"SpaceBio::Metabolism: Urea Cycle","SpaceBio","Metabolism: Urea Cycle",6,3,NA,FALSE
+"SpaceBio::Metabolism: Gluconeogenesis","SpaceBio","Metabolism: Gluconeogenesis",5,2,NA,FALSE
+"SpaceBio::Metabolism: NADPH Synthesis-pentose Phosphate Cycle","SpaceBio","Metabolism: NADPH Synthesis-pentose Phosphate Cycle",8,7,NA,TRUE
+"SpaceBio::Metabolism: Nucleotide Synthesis","SpaceBio","Metabolism: Nucleotide Synthesis",25,20,NA,TRUE
+"SpaceBio::Metabolism: Nucleotide Synthesis: Mitochondrial","SpaceBio","Metabolism: Nucleotide Synthesis: Mitochondrial",8,5,NA,TRUE
+"SpaceBio::Metabolism: Nucleotide Synthesis: Nuclear","SpaceBio","Metabolism: Nucleotide Synthesis: Nuclear",17,15,NA,TRUE
+"SpaceBio::Metabolism: Folate Single Carbon Metabolism","SpaceBio","Metabolism: Folate Single Carbon Metabolism",13,12,NA,TRUE
+"SpaceBio::Metabolism: Peroxisome","SpaceBio","Metabolism: Peroxisome",24,22,NA,TRUE
+"SpaceBio::Antioxidant Defenses","SpaceBio","Antioxidant Defenses",76,58,"Antioxidant defenses",TRUE
+"SpaceBio::Antioxidant Defenses: Glutathione Metabolism","SpaceBio","Antioxidant Defenses: Glutathione Metabolism",32,22,NA,TRUE
+"SpaceBio::Antioxidant Defenses: Transcription Factors","SpaceBio","Antioxidant Defenses: Transcription Factors",10,10,NA,TRUE
+"SpaceBio::Cytosolic Protein Import","SpaceBio","Cytosolic Protein Import",35,26,NA,TRUE
+"SpaceBio::Cytosolic Protein Import: Tomm","SpaceBio","Cytosolic Protein Import: Tomm",11,7,NA,TRUE
+"SpaceBio::Cytosolic Protein Import: Timm","SpaceBio","Cytosolic Protein Import: Timm",15,13,NA,TRUE
+"SpaceBio::Cytosolic Protein Import: Pre-sequence Cleavage","SpaceBio","Cytosolic Protein Import: Pre-sequence Cleavage",8,6,NA,TRUE
+"SpaceBio::Cytosolic Protein Import: Thioprotein Import","SpaceBio","Cytosolic Protein Import: Thioprotein Import",3,2,NA,FALSE
+"SpaceBio::Global Translation","SpaceBio","Global Translation",179,171,NA,TRUE
+"SpaceBio::Cyto-Ribosome:","SpaceBio","Cyto-Ribosome:",106,99,"Cytosolic ribosome",TRUE
+"SpaceBio::Cyto-Ribosome: Subunits","SpaceBio","Cyto-Ribosome: Subunits",77,75,NA,TRUE
+"SpaceBio::Cyto-Ribosome: Subunits: 40S","SpaceBio","Cyto-Ribosome: Subunits: 40S",31,30,NA,TRUE
+"SpaceBio::Cyto-Ribosome: Subunits: 60S","SpaceBio","Cyto-Ribosome: Subunits: 60S",46,45,NA,TRUE
+"SpaceBio::Cyto-Ribosome: Biogenesis","SpaceBio","Cyto-Ribosome: Biogenesis",33,28,NA,TRUE
+"SpaceBio::Cyto-Ribosome: Biogenesis: 40S","SpaceBio","Cyto-Ribosome: Biogenesis: 40S",35,27,NA,TRUE
+"SpaceBio::Cyto-Ribosome: Biogenesis: 60S","SpaceBio","Cyto-Ribosome: Biogenesis: 60S",27,22,NA,TRUE
+"SpaceBio::HIF/mTOR/Glycolysis","SpaceBio","HIF/mTOR/Glycolysis",160,116,NA,TRUE
+"SpaceBio::HIF","SpaceBio","HIF",103,70,NA,TRUE
+"SpaceBio::HIF: HIF/glycolysis","SpaceBio","HIF: HIF/glycolysis",104,70,NA,TRUE
+"SpaceBio::HIF: HIF Family","SpaceBio","HIF: HIF Family",4,4,NA,FALSE
+"SpaceBio::HIF: HIF Regulators","SpaceBio","HIF: HIF Regulators",9,5,NA,TRUE
+"SpaceBio::HIF: HIF1a Regulation Of  Mitochondrial","SpaceBio","HIF: HIF1a Regulation Of  Mitochondrial",6,4,NA,FALSE
+"SpaceBio::HIF: Selected HIF Target","SpaceBio","HIF: Selected HIF Target",86,58,NA,TRUE
+"SpaceBio::mTOR","SpaceBio","mTOR",34,31,NA,TRUE
+"SpaceBio::mTOR: mTOR Structural","SpaceBio","mTOR: mTOR Structural",23,20,NA,TRUE
+"SpaceBio::mTOR: mTOR Structural: mTORC1","SpaceBio","mTOR: mTOR Structural: mTORC1",19,16,NA,TRUE
+"SpaceBio::mTOR: mTOR Structural: mTORC2","SpaceBio","mTOR: mTOR Structural: mTORC2",4,4,NA,FALSE
+"SpaceBio::mTOR: mTOR Activator","SpaceBio","mTOR: mTOR Activator",11,11,NA,TRUE
+"SpaceBio::mTOR: mTOR Activator: Ampk","SpaceBio","mTOR: mTOR Activator: Ampk",3,3,NA,FALSE
+"SpaceBio::mTOR: mTOR Activator: Gsk3b","SpaceBio","mTOR: mTOR Activator: Gsk3b",4,4,NA,FALSE
+"SpaceBio::mTOR: mTOR Activator: Redd1","SpaceBio","mTOR: mTOR Activator: Redd1",1,1,NA,FALSE
+"SpaceBio::mTOR: mTOR Activator: Akt","SpaceBio","mTOR: mTOR Activator: Akt",3,3,NA,FALSE
+"SpaceBio::Mitophagy","SpaceBio","Mitophagy",37,26,"Mitophagy",TRUE
+"SpaceBio::Mitophagy: Mitochondrial Contact Sites","SpaceBio","Mitophagy: Mitochondrial Contact Sites",11,8,NA,TRUE
+"SpaceBio::Mitophagy: Mitochondrial Fusion-fission","SpaceBio","Mitophagy: Mitochondrial Fusion-fission",5,4,NA,FALSE
+"SpaceBio::RAAS","SpaceBio","RAAS",80,40,NA,TRUE
+"SpaceBio::RAAS: Agt Regulator Axis","SpaceBio","RAAS: Agt Regulator Axis",17,6,NA,TRUE
+"SpaceBio::RAAS: Agt Regulator Axis: Agt Regulator Axis","SpaceBio","RAAS: Agt Regulator Axis: Agt Regulator Axis",12,5,NA,TRUE
+"SpaceBio::RAAS: Agt Regulator Axis: NADPH Oxidase","SpaceBio","RAAS: Agt Regulator Axis: NADPH Oxidase",5,1,NA,FALSE
+"SpaceBio::RAAS: Tissue Damage","SpaceBio","RAAS: Tissue Damage",35,26,NA,TRUE
+"SpaceBio::RAAS: Tissue Damage: Panapoptosis","SpaceBio","RAAS: Tissue Damage: Panapoptosis",35,26,NA,TRUE
+"SpaceBio::RAAS: Tissue Damage: Complement Activation / Fibrin Deposition","SpaceBio","RAAS: Tissue Damage: Complement Activation / Fibrin Deposition",17,10,NA,TRUE
+"SpaceBio::RAAS: Tissue Damage: Syndecans","SpaceBio","RAAS: Tissue Damage: Syndecans",4,3,NA,FALSE
+"SpaceBio::RAAS: Vascular Inflammation","SpaceBio","RAAS: Vascular Inflammation",28,8,NA,TRUE
+"SpaceBio::RAAS: Vascular Inflammation: Hyaluronan Accumulation","SpaceBio","RAAS: Vascular Inflammation: Hyaluronan Accumulation",6,5,NA,TRUE
+"SpaceBio::RAAS: Vascular Inflammation: Bradykinin Production","SpaceBio","RAAS: Vascular Inflammation: Bradykinin Production",22,3,NA,FALSE
